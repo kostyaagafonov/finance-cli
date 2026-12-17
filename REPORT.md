@@ -9,10 +9,10 @@
 |---|---|
 | Название проекта | Finance CLI |
 | Предметная область | Трекер личных финансов, вариант 2 |
-| Автор | [Фамилия Имя] |
-| Группа | [номер группы] |
-| Репозиторий | [ссылка на GitHub] |
-| Дата сдачи | [дата] |
+| Автор | Агафонов Константин |
+| Группа | ИТ-4 |
+| Репозиторий | https://github.com/kostyaagafonov/finance-cli |
+| Дата сдачи | 21.12.2026 |
 | Версия | 1.0.0 |
 
 ## 2. Описание предметной области
@@ -150,7 +150,7 @@ flowchart TD
 ### 4.1. Сводка и среда
 
 <!-- summary:start -->
-Среда измерений: Linux-6.18.64-x86_64-with-glibc2.41, Python 3.12.16.
+Среда измерений: macOS-27.0.1-arm64-arm-64bit-Mach-O, Python 3.14.5.
 
 | Показатель | Значение |
 |---|---:|
@@ -187,51 +187,51 @@ test_only_income (test_analyzers.AnalyzerTests.test_only_income)
 test_totals (test_analyzers.AnalyzerTests.test_totals)
 Суммы и баланс совпадают с ручным расчётом. ... ok
 test_analyze (test_cli.CLITests.test_analyze)
-Фильтр минимальной суммы влияет на расчет. ... [2026-12-17 18:37:59,351] [INFO] Запуск: analyze
-[2026-12-17 18:37:59,352] [INFO] Результат сохранён: /workspace/scratch/b76b87a1792d/build/finance-cli/tmphzzscczk/output.json
+Фильтр минимальной суммы влияет на расчет. ... [2026-12-17 19:10:42,382] [INFO] Запуск: analyze
+[2026-12-17 19:10:42,383] [INFO] Результат сохранён: /var/folders/jq/4fdmz46j3035_lsj0h8xsw6m0000gn/T/tmp6wucbdzc/output.json
 ok
 test_broken_json (test_cli.CLITests.test_broken_json)
-Код 3 при нарушении синтаксиса JSON. ... [2026-12-17 18:37:59,356] [INFO] Запуск: process
-[2026-12-17 18:37:59,356] [ERROR] Некорректные данные: Expecting property name enclosed in double quotes: line 1 column 2 (char 1)
+Код 3 при нарушении синтаксиса JSON. ... [2026-12-17 19:10:42,384] [INFO] Запуск: process
+[2026-12-17 19:10:42,384] [ERROR] Некорректные данные: Expecting property name enclosed in double quotes: line 1 column 2 (char 1)
 ok
 test_empty (test_cli.CLITests.test_empty)
-Пустой JSON обрабатывается без деления на ноль. ... [2026-12-17 18:37:59,357] [INFO] Запуск: stats
-[2026-12-17 18:37:59,357] [WARNING] Пустой список транзакций
-[2026-12-17 18:37:59,358] [WARNING] Нет транзакций для результата
-[2026-12-17 18:37:59,358] [INFO] Результат сохранён: /workspace/scratch/b76b87a1792d/build/finance-cli/tmptbxpuj70/output.json
+Пустой JSON обрабатывается без деления на ноль. ... [2026-12-17 19:10:42,384] [INFO] Запуск: stats
+[2026-12-17 19:10:42,384] [WARNING] Пустой список транзакций
+[2026-12-17 19:10:42,384] [WARNING] Нет транзакций для результата
+[2026-12-17 19:10:42,385] [INFO] Результат сохранён: /var/folders/jq/4fdmz46j3035_lsj0h8xsw6m0000gn/T/tmp2f1skrtn/output.json
 ok
 test_help (test_cli.CLITests.test_help)
 Точка входа выводит справку argparse. ... ok
 test_invalid_minimum (test_cli.CLITests.test_invalid_minimum)
-Минимальная сумма должна быть конечной и неотрицательной. ... [2026-12-17 18:37:59,423] [INFO] Запуск: process
-[2026-12-17 18:37:59,423] [ERROR] Некорректные данные: Некорректный минимум суммы
+Минимальная сумма должна быть конечной и неотрицательной. ... [2026-12-17 19:10:42,435] [INFO] Запуск: process
+[2026-12-17 19:10:42,435] [ERROR] Некорректные данные: Некорректный минимум суммы
 ok
 test_log_append (test_cli.CLITests.test_log_append)
-Файл лога сохраняет предыдущие записи. ... [2026-12-17 18:37:59,423] [INFO] first
-[2026-12-17 18:37:59,424] [DEBUG] second
+Файл лога сохраняет предыдущие записи. ... [2026-12-17 19:10:42,436] [INFO] first
+[2026-12-17 19:10:42,436] [DEBUG] second
 ok
 test_missing (test_cli.CLITests.test_missing)
-Код 1 при отсутствии файла. ... [2026-12-17 18:37:59,425] [INFO] Запуск: process
-[2026-12-17 18:37:59,425] [ERROR] Ошибка чтения: /workspace/scratch/b76b87a1792d/build/finance-cli/tmpoxakw2io/missing.json
+Код 1 при отсутствии файла. ... [2026-12-17 19:10:42,436] [INFO] Запуск: process
+[2026-12-17 19:10:42,436] [ERROR] Ошибка чтения: /var/folders/jq/4fdmz46j3035_lsj0h8xsw6m0000gn/T/tmplsclt0a8/missing.json
 ok
 test_reverse_dates (test_cli.CLITests.test_reverse_dates)
-Некорректный диапазон дат возвращает 3. ... [2026-12-17 18:37:59,427] [INFO] Запуск: process
-[2026-12-17 18:37:59,427] [ERROR] Некорректные данные: Начало позже конца
+Некорректный диапазон дат возвращает 3. ... [2026-12-17 19:10:42,437] [INFO] Запуск: process
+[2026-12-17 19:10:42,437] [ERROR] Некорректные данные: Начало позже конца
 ok
 test_stats_csv (test_cli.CLITests.test_stats_csv)
-CSV, даты и verbose работают из CLI. ... [2026-12-17 18:37:59,428] [INFO] Запуск: stats
-[2026-12-17 18:37:59,429] [DEBUG] Вызов process
-[2026-12-17 18:37:59,429] [DEBUG] Фильтр дат: осталось 2
-[2026-12-17 18:37:59,429] [DEBUG] process: 0.000129 s
-[2026-12-17 18:37:59,429] [INFO] Результат сохранён: /workspace/scratch/b76b87a1792d/build/finance-cli/tmpjtfl6u7k/output.json
+CSV, даты и verbose работают из CLI. ... [2026-12-17 19:10:42,437] [INFO] Запуск: stats
+[2026-12-17 19:10:42,437] [DEBUG] Вызов process
+[2026-12-17 19:10:42,437] [DEBUG] Фильтр дат: осталось 2
+[2026-12-17 19:10:42,437] [DEBUG] process: 0.000065 s
+[2026-12-17 19:10:42,437] [INFO] Результат сохранён: /var/folders/jq/4fdmz46j3035_lsj0h8xsw6m0000gn/T/tmpp72gvwvc/output.json
 ok
 test_success (test_cli.CLITests.test_success)
-Успех возвращает 0 и создаёт корректный JSON. ... [2026-12-17 18:37:59,431] [INFO] Запуск: process
-[2026-12-17 18:37:59,431] [INFO] Результат сохранён: /workspace/scratch/b76b87a1792d/build/finance-cli/tmpj6mpfn14/output.json
+Успех возвращает 0 и создаёт корректный JSON. ... [2026-12-17 19:10:42,438] [INFO] Запуск: process
+[2026-12-17 19:10:42,438] [INFO] Результат сохранён: /var/folders/jq/4fdmz46j3035_lsj0h8xsw6m0000gn/T/tmpaandt7rf/output.json
 ok
 test_write_error (test_cli.CLITests.test_write_error)
-Код 2 при попытке записать в каталог. ... [2026-12-17 18:37:59,432] [INFO] Запуск: process
-[2026-12-17 18:37:59,432] [ERROR] Ошибка сохранения: [Errno 21] Is a directory: '/workspace/scratch/b76b87a1792d/build/finance-cli/tmpeochzsc8'
+Код 2 при попытке записать в каталог. ... [2026-12-17 19:10:42,439] [INFO] Запуск: process
+[2026-12-17 19:10:42,439] [ERROR] Ошибка сохранения: [Errno 21] Is a directory: '/var/folders/jq/4fdmz46j3035_lsj0h8xsw6m0000gn/T/tmp5b6uffsh'
 ok
 test_amount_boundary (test_factories.FactoryTests.test_amount_boundary)
 Минимальная сумма включается в выборку. ... ok
@@ -261,7 +261,7 @@ test_stats (test_pipeline.PipelineTests.test_stats)
 Режим stats возвращает статистику расходов. ... ok
 
 ----------------------------------------------------------------------
-Ran 35 tests in 0.090s
+Ran 35 tests in 0.060s
 
 OK
 ```
@@ -314,32 +314,32 @@ TOTAL                                        230     12    95%
 Набор данных: 5000 транзакций
 
 === cProfile: топ-5 по собственному времени ===
-         14077 function calls in 0.009 seconds
+         14067 function calls in 0.004 seconds
 
    Ordered by: internal time
-   List reduced from 45 to 5 due to restriction <5>
+   List reduced from 43 to 5 due to restriction <5>
 
    ncalls  tottime  percall  cumtime  percall filename:lineno(function)
-     5000    0.004    0.000    0.004    0.000 {method 'copy' of 'dict' objects}
-        1    0.003    0.003    0.004    0.004 analyzer.py:78(summarize_rows)
-     5001    0.001    0.000    0.004    0.000 analyzer.py:67(<genexpr>)
+        1    0.003    0.003    0.003    0.003 analyzer.py:78(summarize_rows)
+     5001    0.001    0.000    0.001    0.000 analyzer.py:67(<genexpr>)
+     5000    0.000    0.000    0.000    0.000 {method 'copy' of 'dict' objects}
+        1    0.000    0.000    0.004    0.004 processor.py:22(process)
      4000    0.000    0.000    0.000    0.000 {method 'get' of 'dict' objects}
-        1    0.000    0.000    0.009    0.009 processor.py:22(process)
 
 
 === timeit: 1000 вызовов каждого фильтра ===
-category_filter: 0.142435 с, 0.142435 мс/вызов
-amount_filter: 0.185701 с, 0.185701 мс/вызов
+category_filter: 0.100891 с, 0.100891 мс/вызов
+amount_filter: 0.170347 с, 0.170347 мс/вызов
 
 === Сравнение режимов (ядро, среднее из 10) ===
-process: 0.002991 с
-analyze: 0.002952 с
-stats: 0.002494 с
+process: 0.002209 с
+analyze: 0.002248 с
+stats: 0.002212 с
 
 === Оптимизация: устранение повторной валидации ===
-До: 0.007876 с
-После: 0.002187 с
-Отношение времени до/после: 3.60x
+До: 0.005994 с
+После: 0.001905 с
+Отношение времени до/после: 3.15x
 Итоги обеих реализаций совпадают.
 ```
 <!-- profile:end -->
@@ -391,14 +391,14 @@ python3 main.py -i data/transactions.csv -o data/output.json -m analyze
 
 <!-- logs:start -->
 ```text
-[2026-12-17 18:37:59,431] [INFO] Результат сохранён: /workspace/scratch/b76b87a1792d/build/finance-cli/tmpj6mpfn14/output.json
-[2026-12-17 18:37:59,432] [INFO] Запуск: process
-[2026-12-17 18:37:59,432] [ERROR] Ошибка сохранения: [Errno 21] Is a directory: '/workspace/scratch/b76b87a1792d/build/finance-cli/tmpeochzsc8'
-[2026-12-17 18:38:00,828] [INFO] Запуск: process
-[2026-12-17 18:38:00,828] [DEBUG] Вызов process
-[2026-12-17 18:38:00,828] [DEBUG] Фильтр категории: осталось 1
-[2026-12-17 18:38:00,828] [DEBUG] process: 0.000080 s
-[2026-12-17 18:38:00,829] [INFO] Результат сохранён: data/output.json
+[2026-12-17 19:10:42,438] [INFO] Результат сохранён: /var/folders/jq/4fdmz46j3035_lsj0h8xsw6m0000gn/T/tmpaandt7rf/output.json
+[2026-12-17 19:10:42,439] [INFO] Запуск: process
+[2026-12-17 19:10:42,439] [ERROR] Ошибка сохранения: [Errno 21] Is a directory: '/var/folders/jq/4fdmz46j3035_lsj0h8xsw6m0000gn/T/tmp5b6uffsh'
+[2026-12-17 19:10:43,488] [INFO] Запуск: process
+[2026-12-17 19:10:43,489] [DEBUG] Вызов process
+[2026-12-17 19:10:43,489] [DEBUG] Фильтр категории: осталось 1
+[2026-12-17 19:10:43,489] [DEBUG] process: 0.000061 s
+[2026-12-17 19:10:43,489] [INFO] Результат сохранён: data/output.json
 ```
 <!-- logs:end -->
 
@@ -406,7 +406,18 @@ python3 main.py -i data/transactions.csv -o data/output.json -m analyze
 
 <!-- history:start -->
 ```text
-История проекта ещё не создана.
+* 7d947f0 docs: add report and profiling
+*   a808e00 merge: integrate command line interface
+|\  
+| * 624c106 test: add finance unit tests
+| * 86cb6a9 feat: add command line interface and logging
+|/  
+*   aacbbbb merge: integrate finance core
+|\  
+| * e67e24b feat: add decorators and processing pipeline
+| * a8c2520 feat: implement finance tracker and filters
+|/  
+* edbc200 chore: initialize finance project
 ```
 <!-- history:end -->
 
